@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/username/repo/main/duels_style_hub.lua"))()
